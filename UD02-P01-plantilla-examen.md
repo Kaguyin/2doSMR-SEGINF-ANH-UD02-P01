@@ -7,7 +7,7 @@
 - **Sistema usado:** Kali / Windows
 
 ## Tarea 1 · César
-- **Clave: Se desplaza 9 veces hacia la derecha
+- **Clave: Se desplaza 17 veces hacia la derecha
 **
 - **Mensaje en claro:LA CRIPTOGRAFÍA PROTEGE LA CONFIDENCIALIDAD DE LA INFORMACIÓN
 **

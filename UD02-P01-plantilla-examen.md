@@ -1,31 +1,33 @@
 # UD02 - Criptografía
 ## Prueba práctica evaluable
 
-- **Nombre y apellidos:**
+- **Nombre y apellidos: Aitor Nieto Haro**
 - **Grupo:** 2SMR
-- **Fecha:**
+- **Fecha: 09/12/2026**
 - **Sistema usado:** Kali / Windows
 
 ## Tarea 1 · César
-- **Clave:**
-- **Mensaje en claro:**
-- **Cómo la he encontrado:**
+- **Clave: Se desplaza 9 veces hacia la derecha
+**
+- **Mensaje en claro:LA CRIPTOGRAFÍA PROTEGE LA CONFIDENCIALIDAD DE LA INFORMACIÓN
+**
+- **Cómo la he encontrado: Con la web que se nos ofreció (CyberCheff) hay una captura demostrandolo, en este caso a simple fuerza bruta que es probar hasta que salga, basicamente son desplazamientos de letras, en este caso hay que desplazar las letras 9 veces para descifrar el mensaje**
 
-![tarea1](tarea1.png)
 
 ## Tarea 2 · Vigenère
-- **Mensaje en claro:**
-- **Operación usada:**
-- **¿Por qué es más difícil de romper que César?:**
+- **Mensaje en claro: EL CIFRADO SIMETRICO USA SOLO UNA CLAVE**
+- **Operación usada: Como sabemos la clave (Segura) simplemente contamos cuantos deplazamientos hay desde las letras SEGURIDAD y ponemos debajo la frase encriptada, contamos cuantos desplazamientos hay desde la A hasta la letra S, despues le sumamos a la cuantas posiciones cambia y sustituimos la letra. Hacemos el mismo preocedimiento con la E, luego G etc... hasta completar la palabra "Seguridad"**
+- **¿Por qué es más difícil de romper que César?: A diferencia de Césa, esta es más compleja debido a que no sigue un orden definido como Cesar, es una palabra **
 
-![tarea2](tarea2.png)
 
 ## Tarea 3 · Cifrado simétrico
 ```
-(comandos usados)
+Todos los comandos estan en capturas
 ```
 - **¿Qué algoritmo indica el archivo cifrado?:**
-- **Problema al enviarlo a otra persona:**
+- ** Algoritmo: SHA256         
+ Hash:
+ E15B5989B12EF51914A2E1667CFC9FFFF64F27FBC5B2660DAFBF5EE1853B1230**
 
 ![tarea3](tarea3.png)
 
